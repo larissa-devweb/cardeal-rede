@@ -99,8 +99,7 @@ As capturas de tela, arquivos de configuração, diagramas e registros dos teste
 
 ## Vídeo de demonstração
 
-[▶️ Assistir à demonstração do projeto](COLE_AQUI_O_LINK_DO_VIDEO)
-
+<video src="./videoDemonstracaoCARDEAL.mp4" controls width="800"></video>
 
 ## Contexto acadêmico
 
