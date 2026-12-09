@@ -81,6 +81,27 @@ O Wireshark foi utilizado para capturar e analisar pacotes relacionados aos prot
 
 As capturas de tela, arquivos de configuração, diagramas e registros dos testes estão organizados nos respectivos diretórios deste repositório.
 
+## Imagens do projeto
+
+### Página Web — Infraestrutura
+
+![Página Web Infraestrutura 1](./paginaWEBInfraestrutura_1.png)
+
+![Página Web Infraestrutura 2](./paginaWEBInfraestrutura_2.png)
+
+### Página Web — Modificada
+
+![Página Web Modificada 1](./paginaWEBModificada_1.png)
+
+![Página Web Modificada 2](./paginaWEBModificada_2.png)
+
+![Página Web Modificada 3](./paginaWEBModificada_3.png)
+
+## Vídeo de demonstração
+
+[▶️ Assistir à demonstração do projeto](COLE_AQUI_O_LINK_DO_VIDEO)
+
+
 ## Contexto acadêmico
 
 Projeto desenvolvido como atividade prática da disciplina de Redes de Computadores 
