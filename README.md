@@ -99,7 +99,9 @@ As capturas de tela, arquivos de configuração, diagramas e registros dos teste
 
 ## Vídeo de demonstração
 
-[▶️ Assistir ao vídeo de demonstração do projeto Cardeal](./videoDemonstracaoCARDEAL.mp4)
+GITHUB: [▶️ Assistir ao vídeo de demonstração do projeto Cardeal](./videoDemonstracaoCARDEAL.mp4)
+
+DRIVE: https://drive.google.com/file/d/1ce69twxVoumEq3J_SUezo03hmZWyTaVM/view?usp=sharing
 
 ## Contexto acadêmico
 Projeto desenvolvido como atividade prática da disciplina de Redes de Computadores 
