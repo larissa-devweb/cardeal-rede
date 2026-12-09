@@ -99,10 +99,9 @@ As capturas de tela, arquivos de configuração, diagramas e registros dos teste
 
 ## Vídeo de demonstração
 
-<video src="./videoDemonstracaoCARDEAL.mp4" controls width="800"></video>
+[▶️ Assistir ao vídeo de demonstração do projeto Cardeal](./videoDemonstracaoCARDEAL.mp4)
 
 ## Contexto acadêmico
-
 Projeto desenvolvido como atividade prática da disciplina de Redes de Computadores 
 
 **Projeto:** Infraestrutura de Rede — Cardeal Ltda.  
